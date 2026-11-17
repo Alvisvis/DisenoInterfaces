@@ -1,0 +1,27 @@
+{
+  "name": "ejemplocodigo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "expo": "~58.0.24",
+    "expo-status-bar": "~58.0.5",
+    "formik": "^2.4.9",
+    "react": "19.3.0",
+    "react-native": "0.88.1",
+    "yup": "^1.7.1"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "yup": "*",
+    "formik": "*",
+    "react-hook-form": "*",
+    "@expo/vector-icons": "^14.0.3",
+    "react-native-paper": "4.9.2",
+    "@hookform/resolvers": "3.9.1",
+    "@hookform/resolvers/yup": "*"
+  },
+  "private": true
+}
