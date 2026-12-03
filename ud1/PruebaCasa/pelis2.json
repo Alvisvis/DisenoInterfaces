@@ -1,0 +1,26 @@
+[
+    {
+        "titulo": "Origen",
+        "director": "Christopher Nolan",
+        "precio": 12,
+        "disponible": true
+    },
+    {
+        "titulo": "Interstellar",
+        "director": "Christopher Nolan",
+        "precio": 15,
+        "disponible": true
+    },
+    {
+        "titulo": "Titanic",
+        "director": "James Cameron",
+        "precio": 10,
+        "disponible": false
+    },
+    {
+        "titulo": "Avatar",
+        "director": "James Cameron",
+        "precio": 14,
+        "disponible": true
+    }
+]
